@@ -91,7 +91,7 @@ export const LandingPage = () => {
           <div className="hero-text animate-up">
             <span className="eyebrow">Professional music feedback</span>
             <h1 className="hero-h1">
-              Get real feedback<br />on your music.
+              Get real feedback<br />on your music
             </h1>
             <p className="hero-body">
               Share your tracks with producers, engineers, and collaborators.
@@ -199,7 +199,7 @@ export const LandingPage = () => {
         <div className="section-inner">
           <div className="section-header-block animate-up">
             <span className="eyebrow">How it works</span>
-            <h2 className="section-h2">Three steps to better feedback.</h2>
+            <h2 className="section-h2">Three steps to better feedback</h2>
             <p className="section-body">
               No lengthy setup. No complicated software. Just upload, share, and start collecting
               meaningful, timestamped feedback in minutes.
@@ -223,7 +223,7 @@ export const LandingPage = () => {
         <div className="section-inner">
           <div className="section-header-block animate-up">
             <span className="eyebrow">Features</span>
-            <h2 className="section-h2">Built for music professionals.</h2>
+            <h2 className="section-h2">Built for music professionals</h2>
           </div>
 
           <div className="features-grid">
@@ -245,18 +245,8 @@ export const LandingPage = () => {
                     <path d="M9 9h6M9 12h6M9 15h4" />
                   </svg>
                 ),
-                title: 'Frequency analysis',
-                body: 'Reviewers rate each frequency band — sub, low-mid, high — with verdicts and notes.',
-              },
-              {
-                icon: (
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                    <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
-                    <line x1="4" y1="22" x2="4" y2="15" />
-                  </svg>
-                ),
-                title: 'Volume feedback',
-                body: 'A calibrated fader lets reviewers indicate the exact dB adjustment they\'d suggest.',
+                title: 'Detailed feedbacks',
+                body: 'Organized feedback by instrument groups and frequency ranges helps you fine-tune every part of your track.',
               },
               {
                 icon: (
@@ -281,15 +271,7 @@ export const LandingPage = () => {
                 title: 'Read tracking',
                 body: 'Mark feedback as read, track which sections you\'ve reviewed, stay organized.',
               },
-              {
-                icon: (
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  </svg>
-                ),
-                title: 'Secure storage',
-                body: 'Files stored on Firebase with per-user access rules. 5 GB free on the Spark tier.',
-              },
+
             ].map((f, i) => (
               <div key={i} className="feature-card animate-up" style={{ animationDelay: `${i * 0.06}s` }}>
                 <div className="feature-icon">{f.icon}</div>
